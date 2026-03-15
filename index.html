@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hust-umi</title>
+    <link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
+    <link rel="shortcut icon" type="image/x-icon" href="images/misc/avater.jpg">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <!-- Bulma Version 0.7.5-->
+    <link rel="stylesheet" href="https://unpkg.com/bulma@0.7.5/css/bulma.min.css" />
+    <link href='css/style.css?_t=20200916' rel='stylesheet' type='text/css'>
+    <script defer src="font-awesome/js/brands.min.js"></script>
+    <script defer src="font-awesome/js/regular.min.js"></script>
+    <script defer src="font-awesome/js/fontawesome.min.js"></script>
+    <style>
+        .red {
+            color: rgb(238, 76, 44);
+            font-style: normal;
+        }
+
+        .blue {
+            color: rgb(238, 76, 44);
+            font-style: normal;
+        }
+
+        #intro {
+            margin-top: 0em !important;
+        }
+
+        .content h3 {
+            margin-bottom: 1em !important;
+            margin-top: 2em !important;
+        }
+
+        .content figure {
+            width: 90%;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+
+        .columns:not(:last-child) {
+            margin-bottom: 1.75rem !important;
+        }
+
+        #sidebar {
+            width: 75%;
+        }
+
+        @media screen and (min-width: 769px),
+        print {
+
+            .column.is-2_5,
+            .column.is-2-tablet {
+                flex: none;
+                width: 20%;
+            }
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.1.1.min.js" crossorigin="anonymous"></script>
+</head>
+
+
+<body>
+    <section class="section">
+        <div class="container">
+            <div class="columns">
+
+                <!-- 左侧边框，头像和meta信息部分 -->
+                <div class="column is-2_5">
+                    <div class="sticky">
+                        <!-- 头像、机构和姓名 -->
+                        <figure class="image" style="width: 11.6rem; margin-top: 6px;">
+                            <img src="images/misc/avater.jpg">
+                        </figure>
+                        <div class="content">
+                            <h2 style="margin-top: 1em">Yuwei Ning</h2>
+                            <p>
+                                <b>Sun Yat-sen University</b><br />
+                                Guangzhou, China<br />
+                            </p>
+                        </div>
+
+                        <!-- github、谷歌学术、邮箱等 -->
+                        <div class="social">
+                            <a href="https://github.com/hust-umi" target="_blank">
+                                <span class="fab fa-github fa-2x"
+                                    style="display:inline; text-decoration: none; color: #4a4a4a;"></span>
+                            </a>
+                            <!-- <a href="https://scholar.google.com/citations?user=xYh5BEIAAAAJ" target="_blank">
+                                <span class="fab fa-google fa-2x"
+                                    style="display:inline; text-decoration: none; color: #4a4a4a; margin-left: 15px"></span>
+                            </a> -->
+                            <a href="mailto:ningyw@mail2.sysu.edu.cn" target="_blank">
+                                <span class="fa-regular fa-envelope fa-2x"
+                                    style="display:inline; text-decoration: none; color: #4a4a4a; margin-left: 15px"></span>
+                            </a>
+                        </div>
+
+                        <!-- 下面是目录，添加或删除目录得手动更改 -->
+                        <div id="sidebar" class="menu sticky is-hidden-mobile">
+                            <!-- <p class="menu-label"><b>Quick Links</b></p> -->
+                            <ul class="menu-list">
+                                <li><a href="#intro">About Me</a></li>
+                                <li><a href="#publications">Publications</a></li>
+                                <li><a href="#experience">Experience</a></li>
+                                <li><a href="#awards">Awards</a></li>
+                                <li><a href="#fun_projects">Fun Projects</a></li>
+                                <!-- <li><a href="#activities">Leadership & Activities</a></li> -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="column right-panel">
+                    <div class="content">
+
+
+                        <!--About Me-->
+                        <h2 id="intro">About Me</h2>
+                        <p>
+                        I am current a first-year master student at the <a href="https://sysu-hcp.net/" target="_blank">HCP lab</a> in the <a href="https://www.sysu.edu.cn/" target="_blank">Sun Yat-sen University</a>, advised by Professors <a href="https://guanbinli.com/" target="_blank">Guanbin Li</a>. 
+                        I hold the Bachelor degree in Electronics and Information Engineering in 2025 from <a href="https://www.hust.edu.cn/" target="_blank">Huazhong University of Science and Technology</a>. I had a wonderful time at Seed Class and <a href="https://dian.org.cn/" target="_blank">Dian Group</a> in HUST.
+                        </p>
+
+                        <p>
+                        My research interests are centered around computer vision, specifically in image and video generation. I also have an interest in vision-language models and their applications. I am passionate about exploring the potential of these technologies.
+                        </p>
+
+
+                        <!--Publications-->
+                        <h2 id="publications">
+                            Publications
+                            <!-- <span style="font-size: 1rem;margin-left: 1rem;position: relative;bottom: .2rem;">
+                                <a href="https://scholar.google.com/citations?user=xYh5BEIAAAAJ" target="_blank"
+                                    style="font-size: 22px;">
+                                    [Google Scholar]
+                                </a>
+                                <a href="https://dblp.org/pid/245/9022.html" target="_blank" style="font-size: 22px;">
+                                    [DBLP]
+                                </a>
+                            </span> -->
+                        </h2>
+
+                        <!--List of publications-->
+                        <article class="columns">
+                            <div class="column is-3">
+                                <figure class="image">
+                                    <img src="images/publications/lookasidevln.png">
+                                </figure>
+                            </div>
+                            <div class="column">
+                                <div class="content">
+                                    <p>
+                                        <b>LookasideVLN: Direction-Aware Aerial Vision-and-Language Navigation</b><br>
+                                        <b>Yuwei Ning</b>, Ganlong Zhao, Yipeng Qin, Si Liu, Yang Liu, Liang Lin, Guanbin Li <br>
+                                        <i>Keywords: Vision-and-Language Navigation, MLLM Agent</i><br> 
+                                        <i>The IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2026</i><br>
+                                        [<a href="https://openaccess.thecvf.com/content/CVPR2026/None" target="_blank">Paper (Coming Soon)</a>]
+                                        [<a href="https://None/" target="_blank">Project Page (Coming Soon)</a>]
+                                        [<a href="https://None/" target="_blank">Code (Coming Soon)</a>]
+                                    </p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="columns">
+                            <div class="column is-3">
+                                <figure class="image">
+                                    <img src="images/publications/vton360.png">
+                                </figure>
+                            </div>
+                            <div class="column">
+                                <div class="content">
+                                    <p>
+                                        <b>VTON 360: High-Fidelity Virtual Try-On from Any Viewing Direction</b><br>
+                                        Zijian He, <b>Yuwei Ning</b>, Yipeng Qin, Guangrun Wang, Sibei Yang, Liang Lin, Guanbin Li<br>
+                                        <i>Keywords: Virtual Try-On, Consistent Generation, 3D Editing</i><br> 
+                                        <i>The IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2025</i><br>
+                                        [<a href="https://openaccess.thecvf.com/content/CVPR2025/papers/He_VTON_360_High-Fidelity_Virtual_Try-On_from_Any_Viewing_Direction_CVPR_2025_paper.pdf" target="_blank">Paper</a>]
+                                        [<a href="https://scnuhealthy.github.io/VTON360/" target="_blank">Project Page</a>]
+                                        [<a href="https://github.com/scnuhealthy/VTON360" target="_blank">Code</a>]
+                                    </p>
+                                </div>
+                            </div>
+                        </article>
+
+
+
+                        <!--Experience-->
+                        <h2 id="experience" style="margin-bottom: 25px;">Experience</h2>
+                        <article class="columns">
+                            <div class="column is-3">
+                                <figure class="image">
+                                    <img src="images/misc/huawei_logo.png" class="img-logo">
+                                </figure>
+                            </div>
+                            <div class="column">
+                                <div class="content">
+                                    <b>Intern</b> | <a href="https://www.huawei.com/en/giv/intelligent-automotive-solution-2030" target="_blank">Intelligent Automotive Solution</a>, Huawei Inc.<br>
+                                    Time: Dec 2025 - Dec 2026.<br>
+                                    <b>Topic: Video Diffusion Model, Self-Driving Data Synthesis.</b>
+                                </div>
+                            </div>
+                        </article>
+
+
+
+                        <!--Awards-->
+                        <h2 id="awards">Awards</h2>
+                        <ul>
+                            <li>First-Class Academic Scholarship, Sun Yat-sen University | 2025</li>
+                            <li>Outstanding Graduate, Huazhong University of Science and Technology | 2025</li>
+                            <li>National Scholarship (Undergraduate), Ministry of Education of China | 2024</li>
+                            <li>Huawei “Intelligent Base” Scholarship (华为智能基座奖学金), Huawei Inc. | 2023</li>
+                        </ul>
+
+
+
+                        <h2 id="fun_projects">Fun Projects</h2>
+                        <article class="columns">
+                            <div class="column is-3">
+                                <figure class="image">
+                                    <video src="images/misc/terminalvideo.mp4" autoplay loop muted></video>
+                                </figure>
+                            </div>
+                            <div class="column">
+                                <div class="content">
+                                    <p>
+                                        <b>Terminal Pixel Player with Colorful Fonts</b><br>
+                                        <i>Problem Setter, 2024 Spring Recruitment Challenge, Dian Group</i><br>
+                                        [<a href="https://github.com/hust-umi/TerminalPixelPlayer" target="_blank">Code</a>]
+                                    </p>
+                                </div>
+                            </div>
+                        </article>
+
+
+                        <article class="columns">
+                            <div class="column is-3">
+                                <figure class="image">
+                                    <img src="images/misc/music-box.gif">
+                                </figure>
+                            </div>
+                            <div class="column">
+                                <div class="content">
+                                    <p>
+                                        <b>Music Box with Dancing Spectrum</b><br>
+                                        <i>Course Project of Seed Class, Huazhong University of Science and Technology</i><br>
+                                        [<a href="https://github.com/hust-umi/SeedClass_Embeded_Course" target="_blank">Code</a>]
+                                    </p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="columns">
+                            <div class="column is-3">
+                                <figure class="image">
+                                    <img src="images/misc/seed_cup.jpeg">
+                                </figure>
+                            </div>
+                            <div class="column">
+                                <div class="content">
+                                    <p>
+                                        <b>PVP Game On Terminal: Bubble Seed Adventure</b><br>
+                                        <i>Problem Setter & Organizing Committee Member, Seed Cup Programming Contest 2023, Huazhong University of Science and Technology</i><br>
+                                        [<a href="https://github.com/hust-umi/seedcup2023-client" target="_blank">Code</a>]
+                                    </p>
+                                </div>
+                            </div>
+                        </article>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Footer -->
+        <footer class="container">
+            <br>
+            <hr>
+            <div class="row" style="text-align: center">
+                <!-- © Zudi Lin -->
+            </div>
+        </footer>
+    </section>
+
+
+    <script>
+
+        var $hashList = $('.menu-list a'), offsetList, maxScrollHeight;
+
+        $('#sidebar').on('click', 'a', function () {
+            activate($(this))
+        });
+
+        $(window).on('resize', debounce(calculateBoundary, 300));
+
+        $(document).on('scroll', debounce(judgeScroll, 300));
+
+        calculateBoundary();
+        judgeScroll();
+
+        function calculateBoundary() {
+            offsetList = $hashList.map(function (idx, ele) {
+                return $(ele.hash).offset().top
+            });
+            maxScrollHeight = $(document).height() - $(window).height()
+        }
+
+        function judgeScroll() {
+            var tps = $("html").scrollTop()
+                ? $("html").scrollTop()
+                : $("body").scrollTop(),
+                len = offsetList.length;
+            if (tps >= maxScrollHeight - 10) {
+                activate($hashList.eq(len - 1));
+                return
+            }
+            for (var i = 0; i < len; i++) {
+                if (tps + 50 < offsetList[i]) {
+                    activate($hashList.eq(Math.max(0, i - 1)));
+                    return
+                }
+            }
+        }
+
+        function activate(ele) {
+            $hashList.removeClass('is-active');
+            ele.addClass('is-active');
+        }
+
+        function debounce(fn, delay) {
+            var timeout = null;
+            return function () {
+                var args = arguments;
+                var context = this;
+                if (!timeout) {
+                    timeout = setTimeout(function () {
+                        timeout = 0;
+                        return fn.apply(context, args);
+                    }, delay);
+                }
+            };
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>
